@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PokeApp</string>
+    <string name="pok_dex_api">PokéDex API</string>
+</resources>
